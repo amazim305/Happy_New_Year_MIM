@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080914">
+<title>For Mim — A New Year Letter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Hind+Siliguri:wght@300;400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#e8c995;--cream:#f7efe5;--muted:#c8bdba;--night:#080914}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--cream);font-family:'Hind Siliguri',sans-serif;overflow-x:hidden}
+.hero{min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;overflow:hidden;padding:70px 22px 90px;background:
+ radial-gradient(ellipse at 50% 72%,rgba(139,69,77,.28),transparent 38%),
+ radial-gradient(ellipse at 50% 110%,rgba(217,160,115,.24),transparent 48%),
+ linear-gradient(180deg,#080914 0%,#171528 48%,#34202d 100%)}
+.hero:before{content:"";position:absolute;inset:0;background:
+ linear-gradient(180deg,rgba(5,6,16,.15),rgba(5,6,16,.12) 55%,rgba(5,6,16,.72)),
+ radial-gradient(ellipse at 50% 100%,transparent 10%,rgba(0,0,0,.5) 100%);z-index:1}
+.sky{position:absolute;inset:0;overflow:hidden}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff4d9;opacity:.6;box-shadow:0 0 9px 2px rgba(255,231,190,.45);animation:twinkle 3s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.2;transform:scale(.7)}to{opacity:1;transform:scale(1.5)}}
+.moon{position:absolute;top:13%;right:16%;width:clamp(62px,9vw,112px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 32%,#fff8e6,#e9d6b6 55%,#b79b87 100%);box-shadow:0 0 55px 18px rgba(239,211,175,.14),0 0 140px 40px rgba(239,211,175,.08);opacity:.9}
+.moon:after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1px solid rgba(255,231,197,.12)}
+.horizon{position:absolute;bottom:-2px;left:-5%;right:-5%;height:31%;background:linear-gradient(0deg,#080914 0%,rgba(13,12,24,.92) 45%,transparent 100%);clip-path:polygon(0 55%,10% 47%,18% 57%,28% 35%,38% 52%,50% 30%,62% 48%,73% 37%,84% 55%,100% 40%,100% 100%,0 100%)}
+.glow{position:absolute;bottom:12%;left:50%;transform:translateX(-50%);width:70vw;height:18vh;background:radial-gradient(ellipse,rgba(202,137,112,.2),transparent 70%);filter:blur(20px)}
+.hero-content{position:relative;z-index:2;max-width:850px;animation:rise 1.5s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+.eyebrow{font:11px 'Playfair Display',serif;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);margin-bottom:28px}
+.hero h1{font:clamp(65px,13vw,142px)/.9 'Great Vibes',cursive;font-weight:400;margin:0;color:#f6e4cf;text-shadow:0 5px 35px rgba(230,181,143,.22)}
+.hero .year{font:clamp(14px,2vw,19px) 'Playfair Display',serif;letter-spacing:.55em;color:#d7b990;margin:23px 0 30px}
+.hero .tagline{font-size:clamp(15px,2vw,19px);font-weight:300;letter-spacing:.04em;color:#e4d8d2}
+.scroll{display:inline-flex;align-items:center;gap:12px;margin-top:58px;color:#d4c0b2;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.scroll span{display:block;width:38px;height:1px;background:var(--gold);animation:line 1.6s infinite ease-in-out}
+@keyframes line{0%,100%{transform:scaleX(.45);opacity:.5}50%{transform:scaleX(1);opacity:1}}
+main{position:relative;background:linear-gradient(180deg,#080914,#10101c 24%,#12111d 100%);padding:0 20px 100px}
+.letter-wrap{max-width:790px;margin:-1px auto 0;position:relative;padding:clamp(45px,8vw,88px) clamp(22px,7vw,76px);background:linear-gradient(145deg,rgba(255,246,232,.075),rgba(255,246,232,.025));border:1px solid rgba(232,201,149,.22);box-shadow:0 30px 100px rgba(0,0,0,.28);backdrop-filter:blur(8px)}
+.letter-wrap:before,.letter-wrap:after{content:"";position:absolute;width:54px;height:54px;border-color:rgba(232,201,149,.5);border-style:solid}
+.letter-wrap:before{top:13px;left:13px;border-width:1px 0 0 1px}
+.letter-wrap:after{bottom:13px;right:13px;border-width:0 1px 1px 0}
+.kicker{text-align:center;color:var(--gold);font:12px 'Playfair Display',serif;letter-spacing:.34em;text-transform:uppercase;margin-bottom:32px}
+.letter-title{text-align:center;font:clamp(32px,5vw,46px) 'Great Vibes',cursive;color:#f3d8ba;margin:0 0 36px}
+.letter{font-size:clamp(15px,1.8vw,17px);line-height:2.05;font-weight:300;color:#e7ded8}
+.letter p{margin:0 0 20px}
+.letter .salute{color:#f1d3b0;font-size:19px}
+.letter .sign{margin-top:34px;text-align:right;color:#e7c79f;line-height:1.8}
+.letter .sign strong{font-weight:400;font-size:18px}
+.divider{width:64px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:34px auto}
+.closing{text-align:center;padding:80px 20px 20px}
+.closing .script{font:clamp(38px,7vw,65px) 'Great Vibes',cursive;color:#e9c7a5}
+.closing p{font:12px 'Playfair Display',serif;letter-spacing:.28em;text-transform:uppercase;color:#a99a9a;margin-top:18px}
+footer{text-align:center;color:#716b77;font-size:11px;letter-spacing:.12em;padding:35px 15px 45px;background:#080914}
+.petals{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.petal{position:absolute;top:-30px;width:9px;height:15px;border-radius:80% 0 80% 0;background:linear-gradient(135deg,#e8b9a7,#8d5362);opacity:.5;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(560deg);opacity:0}}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity 1s ease,transform 1s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:600px){.moon{top:12%;right:9%}.hero{min-height:92svh}.eyebrow{letter-spacing:.28em}.scroll{margin-top:44px}.letter-wrap{padding:54px 24px}.letter{line-height:1.9}.closing{padding-top:65px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+<style>
+:root{--bg:#080914;--s2:#1b1836;--s3:#4a2638;--gold:#efcd96;--title:#f8e6d0;--p1:#f0bfae;--p2:#8d5362}
+body[data-theme=rose]{--bg:#1a0a14;--s2:#43182f;--s3:#8a3b52;--gold:#ffc6b8;--title:#ffe9e4;--p1:#ffc2cf;--p2:#b8456a}
+body[data-theme=aurora]{--bg:#03121a;--s2:#07303a;--s3:#17594f;--gold:#a8ecd2;--title:#e4fff5;--p1:#b9f5dc;--p2:#2f8f83}
+body[data-theme=lavender]{--bg:#0f0b22;--s2:#2b2056;--s3:#66468a;--gold:#dcc6ff;--title:#f3ebff;--p1:#e3ccff;--p2:#7a5ab5}
+body,footer{background:var(--bg);transition:background .8s}
+.hero{background:radial-gradient(ellipse at 50% 100%,var(--s3),transparent 60%),linear-gradient(180deg,var(--bg),var(--s2) 55%,var(--s3))}
+.horizon{background:var(--bg);opacity:.95}
+main{background:radial-gradient(ellipse at 50% 30%,var(--s2),transparent 60%),var(--bg)}
+.hero h1{background:linear-gradient(100deg,var(--title) 30%,var(--gold) 45%,#fff 50%,var(--gold) 55%,var(--title) 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 6px 24px rgba(255,210,170,.25));line-height:1.15;padding:0 .15em;animation:shine 7s linear infinite}
+@keyframes shine{from{background-position:120% 0}to{background-position:-60% 0}}
+.hero .year,.letter-title,.closing .script,.letter .salute,.letter .sign,.kicker{color:var(--gold)}
+.petal{background:linear-gradient(135deg,var(--p1),var(--p2))}
+.letter-wrap{border-radius:180px 180px 14px 14px;padding-top:110px;border-color:color-mix(in srgb,var(--gold) 35%,transparent);box-shadow:0 30px 100px rgba(0,0,0,.4),0 0 80px color-mix(in srgb,var(--gold) 9%,transparent),inset 0 0 0 8px rgba(255,255,255,.015)}
+.letter-wrap:before{display:none}
+.letter p{transition:color .4s,text-shadow .4s}
+.letter p:hover{color:#fff;text-shadow:0 0 18px color-mix(in srgb,var(--gold) 45%,transparent)}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+.scroll{margin-top:30px}
+#themes{position:fixed;z-index:25;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;padding:8px;border-radius:30px;background:rgba(0,0,0,.45);backdrop-filter:blur(8px)}
+#themes button{width:24px;height:24px;border-radius:50%;border:2px solid transparent;cursor:pointer}
+#themes button[aria-pressed=true]{border-color:#fff}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--gold);transform-origin:left;transform:scaleX(0);z-index:40}
+#cover{position:fixed;inset:0;z-index:20;display:grid;place-content:center;justify-items:center;gap:30px;background:radial-gradient(circle,var(--s2),var(--bg) 70%);transition:opacity .9s .5s,visibility 0s 1.4s}
+#env{position:relative;width:min(300px,78vw);aspect-ratio:3/2;background:var(--s3);border:1px solid var(--gold);border-radius:8px;cursor:pointer;padding:0;perspective:700px;box-shadow:0 25px 70px #0009}
+#env i{position:absolute;inset:0 0 auto;height:62%;background:var(--s2);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s}
+#env span{position:absolute;left:50%;top:60%;translate:-50% -50%;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--bg);font:30px 'Great Vibes',cursive}
+#cover p{margin:0;color:var(--title);font-size:16px}
+#cover.open{opacity:0;visibility:hidden}
+#cover.open i{transform:rotateX(180deg)}
+button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+footer{padding-bottom:100px}
+@media(max-width:600px){.letter-wrap{border-radius:110px 110px 12px 12px;padding-top:80px}}
+</style>
+<style>
+.lantern{position:absolute;bottom:-60px;width:22px;height:30px;border-radius:45% 45% 30% 30%;background:linear-gradient(#ffe2a8,#f08a5d);box-shadow:0 0 22px 8px rgba(255,160,90,.35);animation:float linear infinite;opacity:0}
+@keyframes float{10%,75%{opacity:.85}50%{translate:35px -55vh;rotate:6deg}to{translate:-20px -110vh;rotate:-6deg;opacity:0}}
+.shoot{position:absolute;width:130px;height:1.5px;background:linear-gradient(90deg,transparent,#fff);rotate:25deg;opacity:0;animation:shoot 9s ease-in infinite}
+@keyframes shoot{0%{translate:0 0;opacity:0}3%{opacity:1}14%,100%{translate:320px 150px;opacity:0}}
+.moon{animation:breathe 6s ease-in-out infinite alternate}
+@keyframes breathe{to{box-shadow:0 0 80px 30px rgba(255,200,190,.22),0 0 180px 70px rgba(255,170,180,.12);translate:0 -10px}}
+.love{position:fixed;z-index:35;pointer-events:none;color:var(--p1);text-shadow:0 0 10px var(--p2);animation:love 1.8s ease-out forwards}
+@keyframes love{from{opacity:1;transform:translate(-50%,-50%) scale(.4)}to{opacity:0;transform:translate(calc(-50% + var(--dx)),-110px) scale(1.4) rotate(var(--r))}}
+.letter p.ink{opacity:0;transform:translateY(18px);filter:blur(7px);transition:opacity 1.4s,transform 1.4s,filter 1.4s,color .4s,text-shadow .4s}
+.letter p.ink.seen{opacity:1;transform:none;filter:none}
+.divider{position:relative;overflow:visible}
+.divider:after{content:"♥\FE0E";position:absolute;left:50%;top:50%;translate:-50% -50%;color:var(--p1);font-size:20px;animation:beat 1.4s infinite}
+@keyframes beat{15%,45%{scale:1.35}30%,60%{scale:1}}
+#env span{animation:beat 1.4s infinite;font:30px serif}
+#env b{position:absolute;left:12%;right:12%;top:10%;height:75%;border-radius:6px;background:#fff3e6;transition:translate 1s .5s}
+#env:after{content:"";position:absolute;inset:0;background:var(--s3);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:8px}
+#env i{z-index:1}#env span{z-index:2}#env.go span{opacity:0}
+#cover.open{transition:opacity .8s 1.5s,visibility 0s 2.3s}
+#cover.open #env b{translate:0 -55%}
+#cover.open i{z-index:0}
+</style>
+<style>
+.walk{max-width:790px;margin:0 auto;padding:60px 0 0}
+.walk svg{display:block;width:100%;height:auto;color:#10081a}
+.walk .sun{fill:var(--gold);opacity:.85;filter:drop-shadow(0 0 35px var(--p1))}
+.walk .road{stroke:var(--gold);stroke-width:2;stroke-dasharray:14 16;fill:none;opacity:.6;animation:road 1.6s linear infinite}
+.walk .road.l{animation-direction:reverse}
+@keyframes road{to{stroke-dashoffset:-60}}
+.walk .leg{transform-origin:200px 176px;animation:step 1.6s ease-in-out infinite alternate}
+.walk .leg.b{animation-delay:-1.6s}
+@keyframes step{from{rotate:19deg}to{rotate:-19deg}}
+.walk .hair{transform-origin:200px 70px;animation:hair 2.4s ease-in-out infinite alternate}
+@keyframes hair{to{rotate:-6deg}}
+.walk .up text{fill:var(--p1);stroke:none;opacity:0;animation:rise2 3.6s ease-out infinite}
+.walk .up text:nth-child(2){animation-delay:1.2s}.walk .up text:nth-child(3){animation-delay:2.4s}
+@keyframes rise2{15%{opacity:1}to{opacity:0;translate:0 -110px}}
+</style>
+<style>.walk .leg{animation-duration:2.6s}.walk .leg.b{animation-delay:-2.6s}
+.walk .sit{transform-origin:175px 216px;animation:breath 3s ease-in-out infinite alternate}@keyframes breath{to{rotate:1.5deg}}</style>
+</head>
+<body>
+<section class="hero">
+ <div class="sky" id="sky"></div><div class="moon"></div><div class="glow"></div><div class="horizon"></div><div class="petals" id="petals"></div>
+ <div class="hero-content">
+  <div class="eyebrow">A little note, across the distance</div>
+  <h1>For Mim</h1>
+  <div class="year">HAPPY NEW YEAR · 2027</div>
+  <div class="tagline">কিছু মানুষ দূরে থেকেও মনের খুব কাছেই থাকে।</div>
+  <a class="scroll" href="#letter"><span></span>একটি চিঠি<span></span></a>
+ </div>
+</section>
+<main id="letter">
+ <article class="letter-wrap reveal">
+  <div class="kicker">A letter for the new year</div>
+  <h2 class="letter-title">প্রিয় মিম,</h2>
+  <div class="letter">
+   <p>বছরের শেষ বিকেলে দাঁড়িয়ে যখন পেছনে ফিরে তাকাই, তখন কিছু স্মৃতি, কিছু অনুভূতি আর কিছু মানুষের কথা খুব বেশি মনে পড়ে। তুমি তাদেরই একজন।</p>
+   <p>জীবনের সব গল্প হয়তো প্রতিদিন বলা হয়ে ওঠে না। কিছু কথা নীরবতায় থেকে যায়, কিছু অনুভূতি দূরত্বের আড়ালেও বেঁচে থাকে। তোমাকে নিয়ে আমার ভাবনাগুলোও ঠিক তেমনই।</p>
+   <p>জানো, পৃথিবীর সব সুন্দর মানুষকে কাছে পাওয়া যায় না, আবার দূরে থাকলেই কেউ মনের গুরুত্ব হারিয়ে ফেলে না। তুমি আমার কাছে আজও তেমনই একজন গুরুত্বপূর্ণ মানুষ।</p>
+   <p>তোমার সামনে নতুন একটি বছর, নতুন কিছু স্বপ্ন, আর জীবনের একটি গুরুত্বপূর্ণ অধ্যায়—তোমার HSC পরীক্ষা। আমি চাই, তুমি নিজের স্বপ্নগুলোকে গুরুত্ব দাও। প্রতিদিন একটু একটু করে এগিয়ে যাও। মন দিয়ে পড়াশোনা করো, নিজের ওপর বিশ্বাস রাখো। তোমার সাফল্যের খবর একদিন যেন তোমার মুখে সবচেয়ে সুন্দর হাসিটা এনে দেয়।</p>
+   <p>আর আমার কথা যদি বলি, কিছু অপেক্ষার কোনো নির্দিষ্ট সময়সীমা থাকে না। কিছু মানুষকে সময়ের সঙ্গে ভুলে যাওয়া যায় না। তোমার জন্য আমার সেই অপেক্ষাটুকু হয়তো তেমনই। শেষ মুহূর্ত পর্যন্ত তোমার জন্য শুভকামনা থাকবে।</p>
+   <p>নতুন বছরের কাছে আমার চাওয়া খুব বেশি নয়। তুমি ভালো থেকো, নিজের যত্ন নিও, স্বপ্নগুলো পূরণ করো। তোমার জীবনের আকাশটা সুন্দর হোক, প্রতিটি সকাল নতুন আশার আলো নিয়ে আসুক।</p>
+   <p>হয়তো আমাদের গল্পের সব অধ্যায় এখনো লেখা শেষ হয়নি। কিছু পৃষ্ঠা সময়ের কাছে রয়ে গেছে।</p>
+   <div class="divider"></div>
+   <p>নতুন বছরের অনেক অনেক শুভেচ্ছা, মিম।</p>
+   <p>তুমি ভালো থেকো, সবসময়।</p>
+   <p class="sign">— এমন একজন,<br><strong>যার কাছে তুমি এখনো বিশেষ।</strong></p>
+  </div>
+ </article>
+ <section class="walk reveal">
+<svg viewBox="0 0 600 310" role="img" aria-label="মেয়েটি চলে যেতে চায়, হাঁটু গেড়ে বসা ছেলেটি তার হাত ছাড়ছে না">
+<circle class="sun" cx="300" cy="150" r="125"/>
+<path d="M20 272 H310" stroke="var(--gold)" stroke-width="2" opacity=".6"/><path class="road l" d="M310 272 H580"/>
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<g class="sit">
+<path d="M178 216 L186 262 L134 266 l-10 -7" stroke-width="16"/>
+<path d="M182 214 L230 218 L232 266 h18" stroke-width="17"/>
+<path d="M168 214 L184 152 L208 156 L192 218 Z" stroke-width="12" fill="currentColor"/>
+<circle cx="207" cy="122" r="21" stroke="none" fill="currentColor"/>
+<path d="M226 115 l8 9 -9 3 M200 142 L196 157" stroke-width="8"/>
+<path d="M188 162 Q168 200 214 214" stroke-width="11"/>
+</g>
+<path d="M198 160 Q252 192 318 178" stroke-width="11"/>
+<g transform="translate(600 0) scale(-1 1)"><g class="body"><g class="leg b"><path d="M200 176 L200 216 L200 260" stroke-width="11"/><path d="M200 262 h-15" stroke-width="9"/></g><g class="leg a"><path d="M200 176 L200 216 L200 260" stroke-width="11"/><path d="M200 262 h-15" stroke-width="9"/></g><path d="M200 54 C176 54 173 80 177 98 C168 128 176 180 158 254 Q195 264 222 254 Q244 262 266 248 C232 210 232 140 224 104 C230 74 220 54 200 54 Z" fill="currentColor" stroke="none"/>
+<path class="hair" d="M214 68 C236 100 232 150 262 186 Q232 188 214 160 Z" fill="currentColor" stroke="none"/>
+<path d="M179 79 Q186 74 195 77 Q188 85 179 82 Z" fill="#f6d8c4" stroke="none"/>
+<circle cx="185" cy="79.5" r="1.8" fill="currentColor" stroke="none"/>
+<path d="M208 118 Q236 154 266 170" stroke-width="17"/>
+<path d="M266 170 L282 178" stroke-width="8"/></g></g>
+</g>
+<circle cx="318" cy="178" r="8" fill="currentColor"/>
+<g class="up" font-size="18"><text x="309" y="164">♥&#xFE0E;</text><text x="323" y="164">♥&#xFE0E;</text><text x="314" y="164">♥&#xFE0E;</text></g>
+</svg>
+</section>
+<section class="closing reveal">
+  <div class="script">May your year be beautiful.</div>
+  <p>With warmth · Always wishing you well</p>
+ </section>
+</main>
+<footer>MADE WITH CARE · NEW YEAR 2027</footer>
+<script>
+const sky=document.getElementById('sky');
+for(let i=0;i<95;i++){const s=document.createElement('i');s.className='star';s.style.left=(Math.random()*100)+'%';s.style.top=(Math.random()*78)+'%';s.style.animationDelay=(Math.random()*4)+'s';s.style.animationDuration=(2+Math.random()*4)+'s';sky.appendChild(s)}
+const petals=document.getElementById('petals');
+for(let i=0;i<22;i++){const p=document.createElement('i');p.className='petal';p.style.left=(Math.random()*100)+'%';p.style.animationDuration=(12+Math.random()*16)+'s';p.style.animationDelay=(-Math.random()*25)+'s';p.style.setProperty('--drift',(Math.random()*180-90)+'px');p.style.opacity=(.18+Math.random()*.38);petals.appendChild(p)}
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+<canvas id="fx" aria-hidden="true"></canvas><div id="bar"></div><div id="themes" role="group" aria-label="থিম"></div>
+<script>
+(()=>{
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const box=document.getElementById('themes');
+[['night','রাত','#efcd96'],['rose','গোলাপ','#ff8fa3'],['aurora','অরোরা','#5fd9ae'],['lavender','ল্যাভেন্ডার','#b794f6']].forEach(([id,name,c],i)=>{
+ const b=document.createElement('button');b.style.background=c;b.title=name;b.setAttribute('aria-label',name+' থিম');b.setAttribute('aria-pressed',i==0);
+ b.onclick=()=>{document.body.dataset.theme=id;box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))};box.appendChild(b)});
+
+const cv=document.getElementById('fx'),g=cv.getContext('2d');let parts=[],run=false;
+const size=()=>{cv.width=innerWidth;cv.height=innerHeight};size();addEventListener('resize',size);
+function burst(x,y){if(calm)return;const h=325+Math.random()*50,k=.2+Math.random()*.08;for(let i=0;i<60;i++){const t=i/60*6.283;parts.push({x,y,vx:16*Math.sin(t)**3*k,vy:-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))*k,l:1,c:`hsl(${h+Math.random()*20},95%,${70+Math.random()*18}%)`})}if(!run){run=true;tick()}}
+function tick(){g.clearRect(0,0,cv.width,cv.height);parts=parts.filter(p=>p.l>0);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.015;p.vx*=.98;p.l-=.012;g.globalAlpha=Math.max(p.l,0);g.fillStyle=p.c;g.beginPath();g.font='11px serif';g.fillText('♥\uFE0E',p.x,p.y)});if(parts.length)requestAnimationFrame(tick);else run=false}
+const show=n=>{for(let i=0;i<n;i++)setTimeout(()=>burst(innerWidth*(.15+Math.random()*.7),innerHeight*(.12+Math.random()*.4)),i*420)};
+document.querySelector('.hero').addEventListener('click',e=>{if(!e.target.closest('a'))burst(e.clientX,e.clientY)});
+
+const cover=document.createElement('div');cover.id='cover';
+cover.innerHTML='<button id="env" aria-label="চিঠিটি খুলুন"><i></i><span>M</span></button><p>মিম, তোমার জন্য একটি চিঠি। খুলতে স্পর্শ করো।</p>';
+document.body.appendChild(cover);document.body.style.overflow='hidden';
+cover.querySelector('button').onclick=()=>{cover.classList.add('open');document.body.style.overflow='';setTimeout(()=>show(4),900)};
+
+const bar=document.getElementById('bar');
+addEventListener('scroll',()=>{bar.style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight)||0})`},{passive:true});
+})();
+</script>
+<script>
+(()=>{
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const env=document.getElementById('env');
+env.querySelector('span').textContent='♥\uFE0E';
+env.insertAdjacentHTML('afterbegin','<b></b>');
+env.addEventListener('click',()=>env.classList.add('go'));
+if(calm)return;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('.letter p').forEach(p=>{p.classList.add('ink');io.observe(p)});
+const hero=document.querySelector('.hero');
+const add=(cls,css)=>{const d=document.createElement('i');d.className=cls;d.style.cssText=css;hero.appendChild(d)};
+for(let i=0;i<9;i++)add('lantern',`left:${5+Math.random()*90}%;scale:${.5+Math.random()*.7};animation-duration:${16+Math.random()*14}s;animation-delay:${-Math.random()*25}s`);
+for(let i=0;i<3;i++)add('shoot',`left:${Math.random()*60}%;top:${5+Math.random()*30}%;animation-delay:${i*3+1}s`);
+const love=(x,y)=>{const h=document.createElement('span');h.className='love';h.textContent='♥\uFE0E';h.style.cssText=`left:${x}px;top:${y}px;font-size:${12+Math.random()*14}px;--dx:${Math.random()*80-40}px;--r:${Math.random()*60-30}deg`;document.body.appendChild(h);setTimeout(()=>h.remove(),1800)};
+addEventListener('pointerdown',e=>{for(let i=0;i<5;i++)setTimeout(()=>love(e.clientX,e.clientY),i*90)});
+let last=0;addEventListener('pointermove',e=>{if(Date.now()-last>130){last=Date.now();love(e.clientX,e.clientY)}});
+})();
+</script>
+</body>
+</html>
